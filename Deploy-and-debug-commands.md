@@ -39,7 +39,6 @@ in .vscode directory set
             `"type": "coreclr",`
             `"request": "attach"`
         `}`
-
     `]`
 
 for console and web debug processes
@@ -47,3 +46,6 @@ for console and web debug processes
 for project operations:
 dotnet new classlib -o <name of folder> -n <name of project>
 then dotnet sln add <foldername>/<project name with extension>
+
+add migration: dotnet ef migrations add <name of migration> -p <name of project> -c <name of context> -s <name of startup project>
+update database: dotnet ef database update -c <name of context> -s <name of startup project>
