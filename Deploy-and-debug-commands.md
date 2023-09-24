@@ -1,4 +1,5 @@
 basic commands examples:
+```
 build:
     dotnet build
 clean:
@@ -9,6 +10,7 @@ watch:
     dotnet watch --project src/Main/Main.csproj run
 start:
     dotnet run --project src/Main/Main.csproj
+```
 
 to debug: 
 in .vscode directory set 
