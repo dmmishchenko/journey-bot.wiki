@@ -15,33 +15,35 @@ start:
 to debug: 
 in .vscode directory set 
 
-`"configurations": [`
-        `{`
-            `"name": ".NET Core Launch (web)",`
-            `"type": "coreclr",`
-            `"request": "launch",`
-            `"preLaunchTask": "build",`
-            `"program": "${workspaceFolder}/bin/Debug/7.0/JourneyBot.Web>",`
-            `"args": [],`
-            `"cwd": "${workspaceFolder}",`
-            `"stopAtEntry": false,`
-            `"serverReadyAction": {`
-                `"action": "openExternally",`
-                `"pattern": "\\bNow listening on:\\s+(https?://\\S+)"`
-            `},`
-            `"env": {`
-                `"ASPNETCORE_ENVIRONMENT": "Development"`
-            `},`
-            `"sourceFileMap": {`
-                `"/Views": "${workspaceFolder}/Views"`
-            `}`
-        `},`
-        `{`
-            `"name": ".NET Core Attach",`
-            `"type": "coreclr",`
-            `"request": "attach"`
-        `}`
-    `]`
+```
+"configurations": [
+        {
+            "name": ".NET Core Launch (web)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/bin/Debug/7.0/JourneyBot.Web>",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "stopAtEntry": false,
+            "serverReadyAction": {
+                "action": "openExternally",
+                "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            },
+            "sourceFileMap": {
+                "/Views": "${workspaceFolder}/Views"
+            }
+        },
+        {
+            "name": ".NET Core Attach",
+            "type": "coreclr",
+            "request": "attach"
+        }
+    ]
+```
 
 for console and web debug processes
 
